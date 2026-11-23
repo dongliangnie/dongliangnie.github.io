@@ -1323,28 +1323,26 @@ body {
 }
 
 /* ==========================================================================
-   Social badges (services without a bundled icon font glyph)
+   Social logo icons (services without a bundled icon font glyph)
    ========================================================================== */
 
-.social-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.social-logo-icon {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.14em;
+  border-radius: 3px;
+}
+
+.hero__btn .social-logo-icon {
   width: 1.15em;
   height: 1.15em;
-  border-radius: 4px;
-  font-family: var(--dln-font);
-  font-size: 0.86em;
-  font-weight: 700;
-  line-height: 1;
-  vertical-align: -0.12em;
-  color: #fff;
+  vertical-align: -0.16em;
 }
 
-.social-badge--xhs {
-  background: #ff2442;
-}
-
-.author__urls .social-badge--xhs {
+.author__urls .social-logo-icon {
+  width: 1.15em;
+  height: 1.15em;
   margin-right: 0.45rem;
+  vertical-align: -0.16em;
 }
