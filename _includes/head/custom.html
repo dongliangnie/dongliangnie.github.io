@@ -2,6 +2,10 @@
 
 <!-- start custom head snippets -->
 
+<!-- Preload self-hosted fonts for faster first paint -->
+<link rel="preload" href="{{ base_path }}/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ base_path }}/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
 <!-- Support for Academicons - served from /assets (bundled with the repo) so the
      icon font never depends on a third-party CDN being reachable -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.min.css">

@@ -9,6 +9,7 @@ redirect_from:
 ---
 
 <div class="hero">
+  <p class="hero__eyebrow">Computer Science &middot; Shanghai University</p>
   <h1 class="hero__title">Dongliang Nie</h1>
   <p class="hero__tagline">Undergraduate in Computer Science and Technology at Shanghai University (2023–2027). In 2027 I will join Fudan University as a Ph.D. student, under the supervision of Professor Hao Li. My research interests lie in representation learning, world models, and large language model (LLM) post-training.</p>
   <ul class="hero__interests">
@@ -57,10 +58,36 @@ redirect_from:
 
 ## Awards
 
-* ICPC 50th Asia Regional Contest (Nanjing) — Bronze
-* CCPC 11th China Collegiate Programming Contest (Jinan) — Bronze
+<div class="award-list">
+  <div class="award-item">
+    <span class="award-item__icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+    <div class="award-item__body">
+      <div class="award-item__title">ICPC 50th Asia Regional Contest</div>
+      <div class="award-item__detail">Nanjing &middot; Bronze Medal</div>
+    </div>
+  </div>
+  <div class="award-item">
+    <span class="award-item__icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+    <div class="award-item__body">
+      <div class="award-item__title">CCPC 11th China Collegiate Programming Contest</div>
+      <div class="award-item__detail">Jinan &middot; Bronze Medal</div>
+    </div>
+  </div>
+</div>
 
 ## Contact
 
-* Email: [niedongliang1217@shu.edu.cn](mailto:niedongliang1217@shu.edu.cn)
-* GitHub: [github.com/dongliangnie](https://github.com/dongliangnie)
+<div class="contact-list">
+  <a class="contact-item" href="mailto:niedongliang1217@shu.edu.cn">
+    <span class="contact-item__icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+    <span class="contact-item__label">Email</span>
+    <span class="contact-item__value">niedongliang1217@shu.edu.cn</span>
+    <i class="fas fa-arrow-up-right-from-square contact-item__arrow" aria-hidden="true"></i>
+  </a>
+  <a class="contact-item" href="https://github.com/dongliangnie">
+    <span class="contact-item__icon"><i class="fab fa-github" aria-hidden="true"></i></span>
+    <span class="contact-item__label">GitHub</span>
+    <span class="contact-item__value">github.com/dongliangnie</span>
+    <i class="fas fa-arrow-up-right-from-square contact-item__arrow" aria-hidden="true"></i>
+  </a>
+</div>
