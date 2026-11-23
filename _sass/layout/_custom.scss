@@ -1229,6 +1229,14 @@ body {
   font-size: 0.95rem;
 }
 
+.award-item__body {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: nowrap;
+  gap: 0.15rem 0.6rem;
+  min-width: 0;
+}
+
 .award-item__title {
   font-family: var(--dln-font-display);
   font-size: 1.08rem;
@@ -1239,9 +1247,16 @@ body {
 }
 
 .award-item__detail {
-  margin-top: 0.1rem;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
   color: var(--dln-text-soft);
+}
+
+@include breakpoint(max-width $small) {
+  .award-item__body {
+    flex-wrap: wrap;
+    gap: 0.1rem 0.45rem;
+  }
 }
 
 .contact-item {
@@ -1305,4 +1320,31 @@ body {
     padding-left: calc(38px + 0.95rem);
     text-align: left;
   }
+}
+
+/* ==========================================================================
+   Social badges (services without a bundled icon font glyph)
+   ========================================================================== */
+
+.social-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15em;
+  height: 1.15em;
+  border-radius: 4px;
+  font-family: var(--dln-font);
+  font-size: 0.86em;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: -0.12em;
+  color: #fff;
+}
+
+.social-badge--xhs {
+  background: #ff2442;
+}
+
+.author__urls .social-badge--xhs {
+  margin-right: 0.45rem;
 }

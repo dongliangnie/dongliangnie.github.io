@@ -21,6 +21,8 @@ redirect_from:
     <a class="hero__btn hero__btn--primary" href="mailto:niedongliang1217@shu.edu.cn"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
     <a class="hero__btn" href="https://scholar.google.com/citations?user=1VIUUqAAAAAJ&hl=en&authuser=1"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
     <a class="hero__btn" href="https://github.com/dongliangnie"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+    <a class="hero__btn" href="https://www.zhihu.com/people/ndl-39/posts"><i class="fab fa-zhihu" aria-hidden="true"></i>Zhihu</a>
+    <a class="hero__btn" href="https://www.xiaohongshu.com/user/profile/651ec553000000002402c71a?xsec_token=YBzfz2aCuszfogn3VU7G_Pp6b0HMUOof8uwJ4rqbRgSV0%3D&xsec_source=app_share&xhsshare=WeixinSession&shareRedId=ODszRUY6OTw2NzUyOTgwNjg3OTlHPDdK&apptime=1795445184&share_id=007ae286c4ad4840801a383636e20b97&share_channel=wechat&track_code=2y537wWdthO"><span class="social-badge social-badge--xhs" aria-hidden="true">&#23567;</span>Xiaohongshu</a>
   </div>
 </div>
 
