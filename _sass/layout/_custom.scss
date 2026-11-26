@@ -564,6 +564,22 @@ h3, h4, h5, h6 {
     var(--dln-surface);
   box-shadow: var(--dln-shadow-sm);
   overflow: hidden;
+  isolation: isolate;
+
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -4.5rem;
+    bottom: -6rem;
+    width: 15rem;
+    height: 15rem;
+    border: 1px solid var(--dln-accent-line);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1.4rem var(--dln-accent-soft),
+                0 0 0 2.8rem rgba(26, 106, 128, 0.035);
+    pointer-events: none;
+  }
 }
 
 .hero__eyebrow {
@@ -594,6 +610,7 @@ h3, h4, h5, h6 {
   font-size: 1.06rem;
   line-height: 1.74;
   color: var(--dln-text-soft);
+  text-wrap: pretty;
 }
 
 .page__content .hero__interests {
@@ -678,6 +695,24 @@ h3, h4, h5, h6 {
     i {
       color: #fff;
     }
+  }
+}
+
+.hero__btn:focus-visible,
+.page__content a:focus-visible,
+.masthead__menu-item a:focus-visible {
+  outline: 3px solid var(--dln-accent-line);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }
 
