@@ -1,4 +1,4 @@
 ---
 permalink: /internships/
-redirect_to: /
+redirect_to: /#experience
 ---

@@ -51,6 +51,33 @@ redirect_from:
   </div>
 </div>
 
+## Experience {#experience}
+
+<div class="edu-list experience-list">
+  <div class="edu-item experience-item">
+    <div class="edu-item__logo">
+      <img class="edu-item__mark edu-item__mark--shu" src="{{ '/images/shu-emblem.png' | relative_url }}" alt="Shanghai University emblem">
+    </div>
+    <div class="edu-item__body">
+      <div class="edu-item__school">Shanghai University</div>
+      <div class="edu-item__degree">Research Intern, <a href="https://github.com/intcomp">Intelligent Computing Laboratory</a></div>
+      <div class="experience-item__mentor">Advised by <a href="https://kaizhao.net/">Prof. Kai Zhao</a></div>
+    </div>
+    <div class="edu-item__period">Nov 2025 – Jul 2026</div>
+  </div>
+  <div class="edu-item experience-item">
+    <div class="edu-item__logo">
+      <img class="edu-item__mark experience-item__mark" src="{{ '/images/coowa-logo.png' | relative_url }}" alt="COOWA logo">
+    </div>
+    <div class="edu-item__body">
+      <div class="edu-item__school"><a href="https://www.cowarobot.com/">COOWA</a></div>
+      <div class="edu-item__degree">Research Intern, World Models</div>
+      <div class="experience-item__mentor">Advised by Haoyu Wang and <a href="https://scholar.google.com/citations?user=s8m-hZoAAAAJ&amp;hl=en">Pai Peng</a></div>
+    </div>
+    <div class="edu-item__period">Nov 2026 – Present</div>
+  </div>
+</div>
+
 ## Awards {#awards}
 
 <div class="award-list">

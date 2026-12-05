@@ -1446,6 +1446,16 @@ body {
   border-bottom: 0;
 }
 
+.experience-item__mentor {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--dln-text-soft);
+}
+
+.page__content .experience-item__mark {
+  height: 48px;
+}
+
 .pub-entry__title a {
   color: var(--dln-heading);
   text-decoration: none;
