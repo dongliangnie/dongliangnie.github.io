@@ -158,6 +158,44 @@ h3, h4, h5, h6 {
   background: transparent;
 }
 
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.masthead__brand {
+  flex: 0 0 auto;
+  margin-right: auto;
+  color: var(--dln-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover,
+  &.selected {
+    color: var(--dln-accent);
+  }
+}
+
+.masthead #site-nav {
+  flex: 0 0 17rem;
+  width: 17rem;
+  min-width: 0;
+  margin-left: auto;
+}
+
+@media (max-width: 600px) {
+  .masthead #site-nav {
+    flex-basis: 11.5rem;
+    width: 11.5rem;
+  }
+}
+
+.masthead .greedy-nav .visible-links > li:first-child {
+  font-weight: 500;
+}
+
 .masthead__menu-item {
   a {
     position: relative;
@@ -755,6 +793,10 @@ h3, h4, h5, h6 {
   line-height: 1.74;
   color: var(--dln-text-soft);
   text-wrap: pretty;
+}
+
+.hero__tagline + .hero__tagline {
+  margin-top: 0.85rem;
 }
 
 .page__content .hero__interests {
@@ -1583,18 +1625,17 @@ body {
   display: flex;
   align-items: center;
   gap: 0.95rem;
-  padding: 0.85rem 1.1rem;
-  border: 1px solid var(--dln-border);
-  border-radius: var(--dln-radius);
-  background: var(--dln-surface);
-  box-shadow: var(--dln-shadow-xs);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--dln-border);
+  background: transparent;
+}
 
-  &:hover {
-    transform: translateY(-2px);
-    border-color: var(--dln-accent-line);
-    box-shadow: var(--dln-shadow-sm);
-  }
+.award-item:last-child {
+  border-bottom: 0;
+}
+
+.award-list {
+  gap: 0;
 }
 
 .award-item__icon,
@@ -1613,9 +1654,9 @@ body {
 
 .award-item__body {
   display: flex;
-  align-items: baseline;
-  flex-wrap: nowrap;
-  gap: 0.15rem 0.6rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
   min-width: 0;
 }
 
@@ -1630,15 +1671,7 @@ body {
 
 .award-item__detail {
   font-size: 0.82rem;
-  white-space: nowrap;
   color: var(--dln-text-soft);
-}
-
-@include breakpoint(max-width $small) {
-  .award-item__body {
-    flex-wrap: wrap;
-    gap: 0.1rem 0.45rem;
-  }
 }
 
 .contact-item {

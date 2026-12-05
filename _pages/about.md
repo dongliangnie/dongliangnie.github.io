@@ -10,7 +10,8 @@ redirect_from:
 
 <div class="hero" id="about">
   <h2 class="hero__section-title">About</h2>
-  <p class="hero__tagline">Undergraduate in Computer Science and Technology at Shanghai University (2023–2027). In 2027 I will join Fudan University as a Ph.D. student, under the supervision of Professor Hao Li. My research interests lie in representation learning, world models, and large language model (LLM) post-training.</p>
+  <p class="hero__tagline">I am an undergraduate in Computer Science and Technology at Shanghai University (2023–2027). In 2027, I will join Fudan University as a Ph.D. student under the supervision of <a href="https://ai3.fudan.edu.cn/info/1088/1694.htm">Prof. Hao Li</a>.</p>
+  <p class="hero__tagline">I also worked as a research intern in the <a href="https://github.com/intcomp">Intelligent Computing Laboratory</a> at Shanghai University, advised by <a href="https://kaizhao.net/">Prof. Kai Zhao</a>. My research interests lie in representation learning, world models, and large language model (LLM) post-training.</p>
   <ul class="hero__interests">
     <li>Representation Learning</li>
     <li>World Models</li>
@@ -54,17 +55,15 @@ redirect_from:
 
 <div class="award-list">
   <div class="award-item">
-    <span class="award-item__icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
     <div class="award-item__body">
-      <div class="award-item__title">ICPC 50th Asia Regional Contest</div>
-      <div class="award-item__detail">Nanjing &middot; Bronze Medal</div>
+      <div class="award-item__title">ICPC Asia Regional</div>
+      <div class="award-item__detail">50th &middot; Nanjing &middot; Bronze Medal</div>
     </div>
   </div>
   <div class="award-item">
-    <span class="award-item__icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
     <div class="award-item__body">
-      <div class="award-item__title">CCPC 11th China Collegiate Programming Contest</div>
-      <div class="award-item__detail">Jinan &middot; Bronze Medal</div>
+      <div class="award-item__title">CCPC</div>
+      <div class="award-item__detail">11th &middot; Jinan &middot; Bronze Medal</div>
     </div>
   </div>
 </div>
