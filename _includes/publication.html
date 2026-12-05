@@ -1,7 +1,7 @@
 {% include base_path %}
 
 <div class="pub-entry">
-  {% if post.teaser %}
+  {% if post.teaser and include.hide_image != true %}
   <div class="pub-entry__figure">
     {% if post.paperurl %}<a href="{{ post.paperurl }}">{% endif %}
       <img src="{{ post.teaser | prepend: '/images/' | prepend: base_path }}" alt="{{ post.title }}">

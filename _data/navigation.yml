@@ -17,5 +17,5 @@ main:
   - title: "Blog"
     url: /year-archive/
 
-  - title: "Seminar"
-    url: /seminars/
+  # - title: "Seminar"
+  #   url: /seminars/
