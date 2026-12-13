@@ -734,6 +734,26 @@ h3, h4, h5, h6 {
    Home page hero
    ========================================================================== */
 
+/* ASCII ocean inspired by https://w-r-s.github.io/; keep it behind the content. */
+body.is-home {
+  isolation: isolate;
+}
+
+#whale-water {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+@media print, (forced-colors: active) {
+  #whale-water {
+    display: none;
+  }
+}
+
 .hero {
   position: relative;
   margin: 0 0 2.6rem;
