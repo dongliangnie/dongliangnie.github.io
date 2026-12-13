@@ -929,6 +929,8 @@ h3, h4, h5, h6 {
 }
 
 .edu-item {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
   padding: 0.85rem 1.05rem;
   gap: 1rem;
 }
@@ -977,6 +979,7 @@ h3, h4, h5, h6 {
 }
 
 .edu-item__period {
+  align-self: start;
   flex: 0 0 auto;
   margin-left: auto;
   padding: 0.22em 0.7em;
@@ -998,13 +1001,15 @@ h3, h4, h5, h6 {
 
 @include breakpoint(max-width $small) {
   .edu-item {
+    grid-template-columns: 54px minmax(0, 1fr);
     row-gap: 0.2rem;
   }
 
   .edu-item__period {
+    grid-column: 2;
     width: 100%;
     margin-left: 0;
-    padding: 0 0 0 calc(54px + 1rem);
+    padding: 0;
     border: 0;
     background: transparent;
   }
