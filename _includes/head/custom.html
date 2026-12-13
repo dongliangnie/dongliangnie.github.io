@@ -2,6 +2,24 @@
 
 <!-- start custom head snippets -->
 
+{% if page.url == '/' or page.url == '/index.html' %}
+<!-- Keep the decorative canvas out of the layout even with a cached stylesheet. -->
+<style>
+  body.is-home { isolation: isolate; }
+  #whale-water {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+  }
+  @media print, (forced-colors: active) {
+    #whale-water { display: none; }
+  }
+</style>
+{% endif %}
+
 <!-- Preload self-hosted fonts for faster first paint -->
 <link rel="preload" href="{{ base_path }}/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ base_path }}/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
