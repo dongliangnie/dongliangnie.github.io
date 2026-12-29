@@ -94,3 +94,5 @@ redirect_from:
     </div>
   </div>
 </div>
+
+{% include visitor-stats.html %}

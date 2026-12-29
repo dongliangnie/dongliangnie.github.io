@@ -1,0 +1,20 @@
+<h2 id="visitor-map">Visitor Map</h2>
+<div class="visitor-map" data-land="{{ '/files/world-land.geojson' | relative_url }}" data-visitors="{{ '/files/visitors.json' | relative_url }}">
+  <div class="visitor-map__stats" aria-live="polite">
+    <div><span class="visitor-map__label">Pageviews</span><strong><span id="busuanzi_container_site_pv"><span id="busuanzi_value_site_pv">—</span></span></strong><small>Across this website</small></div>
+    <div><span class="visitor-map__label">Visitors</span><strong><span id="busuanzi_container_site_uv"><span id="busuanzi_value_site_uv">—</span></span></strong><small>Total recorded visitors</small></div>
+    <div><span class="visitor-map__label">Countries &amp; Regions</span><strong data-map-countries>—</strong><small data-map-summary>Geographic data pending</small></div>
+  </div>
+  <div class="visitor-map__stage">
+    <div class="visitor-map__controls" role="group" aria-label="Map view">
+      <button type="button" data-map-mode="globe" aria-pressed="true">3D Globe</button>
+      <button type="button" data-map-mode="flat" aria-pressed="false">2D Map</button>
+    </div>
+    <canvas class="visitor-map__canvas" tabindex="0" role="img" aria-label="Visitor globe centered on Shanghai. Drag or use arrow keys to rotate."></canvas>
+    <span class="visitor-map__hint">Drag to explore · Shanghai</span>
+    <span class="visitor-map__tooltip" role="status" hidden></span>
+  </div>
+  <p class="visitor-map__note" data-map-note>Visitor locations will appear once geographic analytics are connected.</p>
+</div>
+<script defer src="{{ '/assets/js/d3.v7.min.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/visitor-map.js' | relative_url }}"></script>

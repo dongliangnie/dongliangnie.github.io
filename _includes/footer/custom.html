@@ -1,5 +1,18 @@
 <!-- start custom footer snippets -->
 
+<!-- Count visits on the published site; local previews do not load the counter. -->
+<script>
+  (function () {
+    var siteUrl = {{ site.url | jsonify }};
+    if (!siteUrl || window.location.hostname !== new URL(siteUrl).hostname) return;
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+    document.head.appendChild(script);
+  })();
+</script>
+
 <!-- Support for MathJax -->
 <script>
   window.MathJax = {
