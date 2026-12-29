@@ -7,36 +7,27 @@
    Sass pipeline.
    ========================================================================== */
 
-/* ==========================================================================
-   Self-hosted web fonts
-   --------------------------------------------------------------------------
-   Inter  -> interface + body copy
-   Newsreader -> display headings (elegant editorial serif)
-   Fonts are bundled in assets/fonts so the site never depends on a CDN.
-   ========================================================================== */
-
+/* Self-hosted Latin Modern Roman, matching the reference site's paper typography. */
 @font-face {
-  font-family: "Inter Variable";
+  font-family: "Latin Modern Roman";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   font-display: swap;
-  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
+  src: url("../fonts/lmroman10-regular.otf") format("opentype");
 }
-
 @font-face {
-  font-family: "Newsreader Variable";
+  font-family: "Latin Modern Roman";
   font-style: normal;
-  font-weight: 200 800;
+  font-weight: 700;
   font-display: swap;
-  src: url("../fonts/newsreader-latin-wght-normal.woff2") format("woff2");
+  src: url("../fonts/lmroman10-bold.otf") format("opentype");
 }
-
 @font-face {
-  font-family: "Newsreader Variable";
+  font-family: "Latin Modern Roman";
   font-style: italic;
-  font-weight: 200 800;
+  font-weight: 400;
   font-display: swap;
-  src: url("../fonts/newsreader-latin-wght-italic.woff2") format("woff2");
+  src: url("../fonts/lmroman10-italic.otf") format("opentype");
 }
 
 /* ==========================================================================
@@ -65,12 +56,9 @@
   --dln-radius-sm           : 8px;
   --dln-radius              : 12px;
   --dln-radius-lg           : 16px;
-  --dln-font                : "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont,
-                              "Segoe UI", "PingFang SC", "Hiragino Sans GB",
-                              "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
-  --dln-font-display        : "Newsreader Variable", "Iowan Old Style", "Charter",
-                              Georgia, "Songti SC", "Source Han Serif SC",
+  --dln-font                : "Latin Modern Roman", "Times New Roman", "Songti SC",
                               "Noto Serif CJK SC", serif;
+  --dln-font-display        : var(--dln-font);
   --dln-font-serif          : var(--dln-font-display);
 }
 
@@ -1780,7 +1768,7 @@ body {
 /* Visitor geography, aligned with the academic home page. */
 .visitor-map {
   margin-top: 1.5rem;
-  &__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 0.9rem; }
+  &__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 0.9rem; }
   &__stats > div {
     min-width: 0;
     padding: 0.85rem 1rem;

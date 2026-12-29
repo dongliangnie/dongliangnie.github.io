@@ -43,7 +43,7 @@
       ctx.beginPath(); ctx.arc(point[0], point[1], radius, 0, Math.PI * 2);
       ctx.fillStyle = accent; ctx.fill();
       if (isHome) {
-        ctx.font = '500 11px sans-serif'; ctx.fillStyle = colors.getPropertyValue('--dln-heading').trim();
+        ctx.font = '400 11px ' + colors.getPropertyValue('--dln-font').trim(); ctx.fillStyle = colors.getPropertyValue('--dln-heading').trim();
         ctx.fillText('Shanghai', point[0] + 10, point[1] + 4);
       }
       hits.push({x: point[0], y: point[1], label: label});
@@ -98,6 +98,7 @@
         return typeof p.name === 'string' && typeof p.country === 'string' && Number.isFinite(p.longitude) && Math.abs(p.longitude) <= 180 && Number.isFinite(p.latitude) && Math.abs(p.latitude) <= 90 && Number.isFinite(p.visits) && p.visits > 0;
       });
       if (locations.length) {
+        root.querySelector('[data-map-country-card]').hidden = false;
         root.querySelector('[data-map-countries]').textContent = new Set(locations.map(function (p) { return p.country; })).size;
         root.querySelector('[data-map-summary]').textContent = 'From recorded locations';
         root.querySelector('[data-map-note]').textContent = 'Approximate visitor locations. Shanghai marks my home base.';
@@ -108,5 +109,6 @@
       resize();
     }).catch(function () { root.querySelector('[data-map-note]').textContent = 'The map could not load. Please try again later.'; });
   if (window.ResizeObserver) new ResizeObserver(resize).observe(root); else window.addEventListener('resize', resize);
+  if (document.fonts) document.fonts.ready.then(schedule);
   new MutationObserver(schedule).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
 })();
