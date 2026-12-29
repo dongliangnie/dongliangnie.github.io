@@ -18,7 +18,7 @@
     {% endif %}
 
     <p class="pub-entry__venue">
-      {{ post.venue }}{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}
+      {{ post.venue }}{% if post.publication_year %}, {{ post.publication_year }}.{% elsif post.date %}, {{ post.date | date: "%Y" }}{% endif %}
     </p>
 
     {% if post.paperurl or post.codeurl or post.websiteurl %}

@@ -1780,8 +1780,15 @@ body {
 /* Visitor geography, aligned with the academic home page. */
 .visitor-map {
   margin-top: 1.5rem;
-  &__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.6rem; }
-  &__stats > div + div { border-left: 1px solid var(--dln-border); padding-left: 1.5rem; }
+  &__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 0.9rem; }
+  &__stats > div {
+    min-width: 0;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--dln-border);
+    border-radius: 8px;
+    background: var(--dln-surface);
+    box-shadow: var(--dln-shadow-xs);
+  }
   &__label, small { display: block; color: var(--dln-text-soft); font-size: 0.65rem; line-height: 1.5; }
   strong { display: block; margin: 0.25rem 0; color: var(--dln-heading); font-family: var(--dln-font-display); font-size: 2rem; font-weight: 500; line-height: 1.2; font-variant-numeric: tabular-nums; }
   small { font-size: 0.55rem; }
@@ -1797,8 +1804,7 @@ body {
   .visitor-map__note { margin: 0.7rem 0 0; font-size: 0.58rem; color: var(--dln-text-soft); line-height: 1.6; }
 }
 @media (max-width: 540px) {
-  .visitor-map__stats { gap: 0.6rem; }
-  .visitor-map__stats > div + div { padding-left: 0.6rem; }
+  .visitor-map__stats { grid-template-columns: 1fr; gap: 0.55rem; }
   .visitor-map strong { font-size: 1.6rem; }
   .visitor-map small { font-size: 0.5rem; }
 }
