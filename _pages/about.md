@@ -11,11 +11,11 @@ redirect_from:
 <div class="hero" id="about">
   <h2 class="hero__section-title">About</h2>
   <p class="hero__tagline">I am an undergraduate in Computer Science and Technology at Shanghai University (2023–2027). In 2027, I will join Fudan University as a Ph.D. student under the supervision of <a href="https://ai3.fudan.edu.cn/info/1088/1694.htm">Prof. Hao Li</a>.</p>
-  <p class="hero__tagline">I also worked as a research intern in the <a href="https://github.com/intcomp">Intelligent Computing Laboratory</a> at Shanghai University, advised by <a href="https://kaizhao.net/">Prof. Kai Zhao</a>. My research interests lie in representation learning, world models, and image and video generation.</p>
+  <p class="hero__tagline">I also worked as a research intern in the <a href="https://github.com/intcomp">Intelligent Computing Laboratory</a> at Shanghai University, advised by <a href="https://kaizhao.net/">Prof. Kai Zhao</a>. My research interests lie in representation learning, world models, and generation.</p>
   <ul class="hero__interests">
     <li>Representation Learning</li>
     <li>World Models</li>
-    <li>Image and Video Generation</li>
+    <li>Generation</li>
   </ul>
 </div>
 
